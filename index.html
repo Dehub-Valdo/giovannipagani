@@ -3,208 +3,137 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Giovanni Pagani Studio</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400&display=swap" rel="stylesheet">
-
-<style>
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-}
-
-body{
-font-family:Inter, sans-serif;
-background:white;
-color:black;
-display:flex;
-}
-
-/* ================= LEFT PANEL ================= */
-
-.sidebar{
-position:fixed;
-left:0;
-top:0;
-width:300px;
-height:100vh;
-padding:50px;
-display:flex;
-flex-direction:column;
-justify-content:space-between;
-background:white;
-border-right:1px solid #eee;
-}
-
-.brand small{
-font-size:12px;
-opacity:0.6;
-}
-
-.brand h1{
-font-family:'Playfair Display', serif;
-font-size:18px;
-margin-top:8px;
-}
-
-.menu{
-display:flex;
-flex-direction:column;
-gap:18px;
-}
-
-.menu a{
-text-decoration:none;
-color:black;
-font-size:14px;
-letter-spacing:1px;
-}
-
-/* ================= RIGHT SCROLL ================= */
-
-.content{
-margin-left:300px;
-width:calc(100% - 300px);
-}
-
-/* GENERIC SECTION */
-
-.section{
-min-height:100vh;
-padding:100px 80px;
-display:flex;
-gap:80px;
-align-items:flex-start;
-}
-
-/* IMAGE SIDE */
-
-.image-col{
-width:50%;
-}
-
-.image-col img{
-width:100%;
-}
-
-/* TEXT SIDE */
-
-.text-col{
-width:50%;
-}
-
-.category{
-font-size:12px;
-opacity:0.6;
-margin-bottom:8px;
-}
-
-.title{
-font-family:'Playfair Display', serif;
-font-size:32px;
-margin-bottom:20px;
-}
-
-/* ABOUT SPECIAL */
-
-.about-image{
-position:sticky;
-top:100px;
-}
-
-/* CONTACT */
-
-.contact p{
-margin-bottom:15px;
-}
-
-/* RESPONSIVE */
-
-@media(max-width:900px){
-
-body{
-flex-direction:column;
-}
-
-.sidebar{
-position:relative;
-width:100%;
-height:auto;
-border-right:none;
-border-bottom:1px solid #eee;
-}
-
-.content{
-margin-left:0;
-width:100%;
-}
-
-.section{
-flex-direction:column;
-padding:60px 30px;
-}
-
-.image-col,
-.text-col{
-width:100%;
-}
-
-}
-
-</style>
+<meta name="description" content="Giovanni Pagani Studio, architecture, interiors and design. Projects since 1996. Milano, Italy.">
+<meta property="og:title" content="Giovanni Pagani Studio">
+<meta property="og:description" content="Architecture, interiors and design. Projects since 1996.">
+<meta property="og:image" content="/assets/img/web/architecture/private-villa/01.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
 </head>
-
 <body>
+<!-- build: dev-0401.1800 -->
 
-<!-- LEFT PANEL -->
+<!-- ================= SIDEBAR (fixed) ================= -->
+<aside class="sidebar">
+  <a href="#" class="logo-box" aria-label="Giovanni Pagani Studio, home">
+    <span class="logo-name">GIOVANNI PAGANI</span>
+    <span class="logo-studio">STUDIO</span>
+  </a>
 
-<div class="sidebar">
+  <nav class="menu" aria-label="Main">
+    <p class="tagline">Projects since 1996</p>
+    <a href="#architecture" class="menu-btn" data-section="architecture">Architecture</a>
+    <a href="#design" class="menu-btn" data-section="design">Design</a>
+    <a href="#about" class="menu-btn" data-section="about">About</a>
+    <a href="#contact" class="menu-btn" data-section="contact">Contact</a>
+  </nav>
+</aside>
 
-<div class="brand">
-<small>Projects since 1996</small>
-<h1>GIOVANNI PAGANI STUDIO</h1>
+<!-- ================= MAIN ================= -->
+<main class="main" id="main">
+
+  <!-- LANDING PAGE -->
+  <section class="view landing" data-view="landing">
+    <div class="landing-image">
+      <img src="/assets/img/web/architecture/private-villa/01.jpg" alt="Private villa, architectural model" fetchpriority="high">
+    </div>
+  </section>
+
+  <!-- ARCHITECTURE PAGE -->
+  <section class="view" data-view="architecture">
+    <header class="section-header"><h1>ARCHITECTURE</h1></header>
+    <p class="section-intro">Gio’ develops a language that brings together art, architecture, and design in a unique aesthetic, poised between rigor and poetry. His works are distinguished by the use of raw yet precious materials (oxidized metals, stone, glass) that carry traces of imperfection and memory. Pure geometric forms are infused with irregular surfaces and patinas, transforming objects and spaces into inhabitable sculptures. Through a balance between minimalism and temporal layering, he creates environments and collections that narrate the passage of time and a radical, contemporary idea of luxury.</p>
+    <div class="project-list" data-list="architecture"></div>
+  </section>
+
+  <!-- DESIGN PAGE -->
+  <section class="view" data-view="design">
+    <header class="section-header"><h1>DESIGN</h1></header>
+    <p class="section-intro">His design is the expression of a refined eclecticism, in which each object becomes the author of its own individual story, and in which the present serves as the medium through which the past is carried into the future, recreating an aesthetic rooted in memory. From these forms of perfect imperfection, born of an unceasing exploration of materials, has developed an artisanal self-production of objects with a distinctive character, capable of holding aesthetics and ethics together through a virtuous supply chain. This process strengthens the culture of making within a network of historic artisan workshops, restoring centrality to the manufacturing gesture. The zeitgeist of Gio’ is that of a fluid, transversal, and hybrid taste, one that blends with ease, personality, and courage different periods, styles, and references. From each it draws a fragment of meaning, and from their sum it shapes a new vision of the relationship between human beings and objects, living spaces, form, and function.</p>
+    <div class="project-list" data-list="design"></div>
+  </section>
+
+  <!-- PROJECT / PRODUCT PAGE -->
+  <section class="view detail" data-view="detail">
+    <header class="section-header"><h1 class="detail-section">ARCHITECTURE</h1></header>
+    <div class="detail-stage">
+      <button class="nav-arrow prev" type="button" aria-label="Previous image"></button>
+      <div class="detail-image">
+        <img alt="">
+      </div>
+      <button class="nav-arrow next" type="button" aria-label="Next image"></button>
+    </div>
+    <div class="name-bar">
+      <h2 class="detail-name"></h2>
+      <span class="detail-count" aria-live="polite"></span>
+    </div>
+  </section>
+
+  <!-- ABOUT PAGE -->
+  <section class="view about" data-view="about">
+    <header class="section-header"><h1>ABOUT</h1></header>
+    <div class="about-inner">
+      <div class="about-text">
+        <p>Giovanni Pagani founded his studio in 1996 in Parma, with the aim of offering architectural and design solutions driven by an unconventional elegance, where boldness and eclecticism merge with a constant pursuit of functionality.</p>
+        <p>A multifaceted architect, Giovanni Pagani’s professional path extends beyond architectural design and interior design to include the industrial design of exclusive furnishing objects.</p>
+
+        <h3>1996–2006</h3>
+        <p>His passion for forms and objects enabled him, even before graduating, to begin collaborating with major Made in Italy design brands. Among the many, it is worth mentioning B&amp;B Italia, Cappellini, Boffi, Giorgetti, and Armani Casa.</p>
+
+        <h3>1996–2025</h3>
+        <p>He designs buildings, residential interiors, and retail spaces, working in the residential, hospitality, and commercial sectors, both in Italy and abroad.</p>
+        <p>Some of the destinations of his projects include: Milan, Rome, Florence, Porto Cervo, London, Miami, New York, Paris, Antwerp, Barcelona, Marbella, Moscow, San Francisco, and the Bahamas.</p>
+        <p>In Italy, he has overseen several projects for the Smeralda Holding Group related to the hospitality sector, while among his international works, particular significance is given to his collaboration with the Qatar Investment Authority, which enabled him to design two shopping malls for the Harrods brand: the first in Porto Cervo and the second in Doha.</p>
+        <p>Giovanni Pagani has completed numerous projects for commercial spaces in both the fashion world and other sectors, collaborating with prestigious brands such as Harrods, Technogym, Max Mara Group, Pinko, Bugatti, Maserati, Hublot, Diane von Furstenberg, Golden Lady, and Pagani Automobili.</p>
+        <p>Strong multicultural influences enrich his creative universe: travel, cinema, painting, sculpture, literature, and music. This connection with artistic languages in general, and with fashion in particular, is deeply felt, especially for its sense of creative dynamism and continuous stylistic exploration.</p>
+
+        <h3>2015</h3>
+        <p>He founded the GIOPAGANI brand, within which he translates certain codes borrowed from fashion, making them the foundation for the creation of exclusive objects with a strong stylistic identity.</p>
+        <p>Born as a brand dedicated to the production of design furniture, it soon evolved into a true world encompassing furniture, lighting, paints, rugs, and textiles. All of this contributes to the creation of unique, immersive environments.</p>
+
+        <h3>2016</h3>
+        <p>He opened the GIOPAGANI Atelier in Milan, a 600 sqm space at Via Montebello 30, in the Brera Design District, where the Maison’s philosophy is fully expressed and where every element helps shape evocative atmospheres.</p>
+
+        <h3>2025</h3>
+        <p>He took part in the founding and creation of DEHUB. The ambition is to go beyond the traditional architecture studio to create a Creative Hub that brings multidisciplinarity into the design approach.</p>
+        <p>Blending aesthetics in all its forms (style, communication, marketing, tradition, innovation, craftsmanship), this is the spirit of the new design laboratory.</p>
+
+        <h3>PHILOSOPHY</h3>
+        <p>An architect and designer, Pagani has made eclecticism his defining hallmark. In his projects, different eras, languages, and even distant references coexist in harmony, never in contrast. Each space becomes a layered narrative, where style turns into storytelling and aesthetics into autobiography. Nothing is left to chance; nothing is neutral or purely functional. Everything contributes to the creation of dense, intimate, and immersive atmospheres.</p>
+        <blockquote>“Designing a building does not simply mean shaping a volume,” he states. “It means restoring meaning to a place. Every intervention, whether new or the result of a renovation, is for me a dialogue with what existed before: a conscious rewriting of time and space.”</blockquote>
+        <p>Giovanni Pagani’s zeitgeist is reflected in a fluid, cross-disciplinary, and hybrid taste that effortlessly blends different periods, styles, and references with personality and boldness. From each element, Pagani extracts a fragment of meaning, and from their sum he develops a new vision of the relationship between people and objects, space and furnishings, form and function. Convinced that design is a journey that must gather memories of the past in order to convey uniqueness, he shapes places where the authenticity of materials dictates the color palette of the environment, creating emotional spaces capable of interpreting those who inhabit them.</p>
+      </div>
+      <div class="about-photo">
+        <img src="/assets/img/web/about/giovanni.jpg" alt="Portrait of Giovanni Pagani" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT PAGE -->
+  <section class="view contact" data-view="contact">
+    <header class="section-header"><h1>CONTACT</h1></header>
+    <div class="contact-inner">
+      <address class="contact-info">
+        <a href="https://maps.google.com/?q=Via+San+Michele+del+Carso+11,+20144+Milano" target="_blank" rel="noopener">Via San Michele del Carso 11<br>20144&nbsp; Milano, Italy</a>
+        <a href="mailto:info@giovannipaganistudio.it">info@giovannipaganistudio.it</a>
+      </address>
+    </div>
+    <div class="name-bar"><h2>STUDIO - HEADQUARTER</h2></div>
+  </section>
+
+  <button class="to-top" type="button" aria-label="Back to top"></button>
+</main>
+
+<!-- ================= FULLSCREEN ================= -->
+<div class="fullscreen" id="fullscreen" role="dialog" aria-label="Image viewer" aria-hidden="true">
+  <img alt="">
 </div>
 
-<nav class="menu">
-
-<a href="#contact">Contact</a>
-</nav>
-
-</div>
-
-<!-- RIGHT CONTENT -->
-
-<div class="content">
-
-
-
-<!-- CONTACT -->
-<section id="contact" class="section contact">
-
-<div class="text-col">
-
-
-
-<p><strong>We're currently working on our digital presence.</strong></p>
-<br>
-<div class="title">Contact</div>
-<p>
-Via San Michele del Carso 11<br>
-20144 Milano, Italy
-</p>
-
-<p>
-info@giovannipaganistudio.it
-</p>
-
-</div>
-
-</section>
-
-</div>
-
+<script src="/data.js"></script>
+<script src="/script.js"></script>
 </body>
 </html>

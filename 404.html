@@ -3,208 +3,45 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Giovanni Pagani Studio</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400&display=swap" rel="stylesheet">
-
+<title>Page not found | Giovanni Pagani Studio</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
 <style>
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-}
-
-body{
-font-family:Inter, sans-serif;
-background:white;
-color:black;
-display:flex;
-}
-
-/* ================= LEFT PANEL ================= */
-
-.sidebar{
-position:fixed;
-left:0;
-top:0;
-width:300px;
-height:100vh;
-padding:50px;
-display:flex;
-flex-direction:column;
-justify-content:space-between;
-background:white;
-border-right:1px solid #eee;
-}
-
-.brand small{
-font-size:12px;
-opacity:0.6;
-}
-
-.brand h1{
-font-family:'Playfair Display', serif;
-font-size:18px;
-margin-top:8px;
-}
-
-.menu{
-display:flex;
-flex-direction:column;
-gap:18px;
-}
-
-.menu a{
-text-decoration:none;
-color:black;
-font-size:14px;
-letter-spacing:1px;
-}
-
-/* ================= RIGHT SCROLL ================= */
-
-.content{
-margin-left:300px;
-width:calc(100% - 300px);
-}
-
-/* GENERIC SECTION */
-
-.section{
-min-height:100vh;
-padding:100px 80px;
-display:flex;
-gap:80px;
-align-items:flex-start;
-}
-
-/* IMAGE SIDE */
-
-.image-col{
-width:50%;
-}
-
-.image-col img{
-width:100%;
-}
-
-/* TEXT SIDE */
-
-.text-col{
-width:50%;
-}
-
-.category{
-font-size:12px;
-opacity:0.6;
-margin-bottom:8px;
-}
-
-.title{
-font-family:'Playfair Display', serif;
-font-size:32px;
-margin-bottom:20px;
-}
-
-/* ABOUT SPECIAL */
-
-.about-image{
-position:sticky;
-top:100px;
-}
-
-/* CONTACT */
-
-.contact p{
-margin-bottom:15px;
-}
-
-/* RESPONSIVE */
-
-@media(max-width:900px){
-
-body{
-flex-direction:column;
-}
-
-.sidebar{
-position:relative;
-width:100%;
-height:auto;
-border-right:none;
-border-bottom:1px solid #eee;
-}
-
-.content{
-margin-left:0;
-width:100%;
-}
-
-.section{
-flex-direction:column;
-padding:60px 30px;
-}
-
-.image-col,
-.text-col{
-width:100%;
-}
-
-}
-
+  .notfound.active { display: flex; flex-direction: column; min-height: 100vh; }
+  .notfound-inner { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2.5vh; text-align: center; padding: 48px 0; }
+  .notfound-inner p { font-size: var(--fs-18); letter-spacing: 0.1em; }
+  .notfound-inner a { font-size: var(--fs-16); letter-spacing: 0.1em; }
 </style>
 </head>
-
 <body>
 
-<!-- LEFT PANEL -->
+<aside class="sidebar">
+  <a href="/" class="logo-box" aria-label="Giovanni Pagani Studio, home">
+    <span class="logo-name">GIOVANNI PAGANI</span>
+    <span class="logo-studio">STUDIO</span>
+  </a>
+  <nav class="menu" aria-label="Main">
+    <p class="tagline">Projects since 1996</p>
+    <a href="/#architecture" class="menu-btn">Architecture</a>
+    <a href="/#design" class="menu-btn">Design</a>
+    <a href="/#about" class="menu-btn">About</a>
+    <a href="/#contact" class="menu-btn">Contact</a>
+  </nav>
+</aside>
 
-<div class="sidebar">
-
-<div class="brand">
-<small>Projects since 1996</small>
-<h1>GIOVANNI PAGANI STUDIO</h1>
-</div>
-
-<nav class="menu">
-
-<a href="#contact">Contact</a>
-</nav>
-
-</div>
-
-<!-- RIGHT CONTENT -->
-
-<div class="content">
-
-
-
-<!-- CONTACT -->
-<section id="contact" class="section contact">
-
-<div class="text-col">
-
-
-
-<h1><strong>We couldn't find what you were looking for</strong></h1>
-<br>
-<div class="title">Contact</div>
-<p>
-Via San Michele del Carso 11<br>
-20144 Milano, Italy
-</p>
-
-<p>
-info@giovannipaganistudio.it
-</p>
-
-</div>
-
-</section>
-
-</div>
+<main class="main">
+  <section class="view notfound active">
+    <header class="section-header"><h1>PAGE NOT FOUND</h1></header>
+    <div class="notfound-inner">
+      <p>We couldn’t find what you were looking for.</p>
+      <a href="/">Back to the homepage</a>
+    </div>
+  </section>
+</main>
 
 </body>
 </html>

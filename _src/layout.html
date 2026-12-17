@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="robots" content="{{robots}}">
+<link rel="canonical" href="{{url}}">
+
+<meta property="og:site_name" content="Giovanni Pagani Studio">
+<meta property="og:type" content="{{og_type}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:image" content="{{image}}">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{{jsonld}}
+</script>
+</head>
+<body>
+
+<!-- ================= SIDEBAR (fixed) ================= -->
+<aside class="sidebar">
+  <a href="/" class="logo-box" aria-label="Giovanni Pagani Studio, home">
+    <span class="logo-name">GIOVANNI PAGANI</span>
+    <span class="logo-studio">STUDIO</span>
+  </a>
+
+  <nav class="menu" aria-label="Main">
+    <p class="tagline">Projects since 1996</p>
+{{menu}}
+  </nav>
+</aside>
+
+<!-- ================= MAIN ================= -->
+<main class="main" id="main">
+{{content}}
+  <button class="to-top" type="button" aria-label="Back to top"></button>
+</main>
+
+<!-- ================= FULLSCREEN ================= -->
+<div class="fullscreen" id="fullscreen" role="dialog" aria-label="Image viewer" aria-hidden="true">
+  <img alt="">
+</div>
+
+<script src="/script.js"></script>
+</body>
+</html>

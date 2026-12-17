@@ -1,0 +1,5 @@
+# GitHub Pages (Jekyll) settings: keep repository-only files off the website.
+# Folders starting with "_" (_src, _docs) are already skipped by Jekyll.
+exclude:
+  - README.md
+  - tools

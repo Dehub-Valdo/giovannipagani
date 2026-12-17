@@ -1,0 +1,15 @@
+# macOS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Working files kept on this computer only (not published)
+*.pptx
+*.tif
+/DESIGN PER GIO/
+
+# Only the web-sized photos are published; originals stay local.
+/assets/*
+!/assets/img/
+/assets/img/*
+!/assets/img/web/

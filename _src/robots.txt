@@ -1,0 +1,5 @@
+# Giovanni Pagani Studio
+User-agent: *
+Allow: /
+
+Sitemap: https://giovannipaganistudio.it/sitemap.xml

@@ -4,44 +4,99 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Page not found | Giovanni Pagani Studio</title>
+<meta name="description" content="This page does not exist.">
 <meta name="robots" content="noindex">
+
+<meta property="og:site_name" content="Giovanni Pagani Studio">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Page not found | Giovanni Pagani Studio">
+<meta property="og:description" content="This page does not exist.">
+<meta property="og:url" content="https://giovannipaganistudio.it/404.html">
+<meta property="og:image" content="https://giovannipaganistudio.it/assets/img/web/architecture/private-villa/01.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
-<style>
-  .notfound.active { display: flex; flex-direction: column; min-height: 100vh; }
-  .notfound-inner { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2.5vh; text-align: center; padding: 48px 0; }
-  .notfound-inner p { font-size: var(--fs-18); letter-spacing: 0.1em; }
-  .notfound-inner a { font-size: var(--fs-16); letter-spacing: 0.1em; }
-</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://giovannipaganistudio.it/#studio",
+      "name": "Giovanni Pagani Studio",
+      "description": "Architecture, interior design and furniture design studio founded in 1996.",
+      "url": "https://giovannipaganistudio.it/",
+      "logo": "https://giovannipaganistudio.it/apple-touch-icon.png",
+      "image": "https://giovannipaganistudio.it/assets/img/web/architecture/private-villa/01.jpg",
+      "email": "info@giovannipaganistudio.it",
+      "foundingDate": "1996",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Via San Michele del Carso 11",
+        "postalCode": "20144",
+        "addressLocality": "Milano",
+        "addressRegion": "MI",
+        "addressCountry": "IT"
+      },
+      "founder": {
+        "@id": "https://giovannipaganistudio.it/#giovanni-pagani"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://giovannipaganistudio.it/#website",
+      "url": "https://giovannipaganistudio.it/",
+      "name": "Giovanni Pagani Studio",
+      "publisher": {
+        "@id": "https://giovannipaganistudio.it/#studio"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
+<!-- ================= SIDEBAR (fixed) ================= -->
 <aside class="sidebar">
   <a href="/" class="logo-box" aria-label="Giovanni Pagani Studio, home">
     <span class="logo-name">GIOVANNI PAGANI</span>
     <span class="logo-studio">STUDIO</span>
   </a>
+
   <nav class="menu" aria-label="Main">
     <p class="tagline">Projects since 1996</p>
-    <a href="/#architecture" class="menu-btn">Architecture</a>
-    <a href="/#design" class="menu-btn">Design</a>
-    <a href="/#about" class="menu-btn">About</a>
-    <a href="/#contact" class="menu-btn">Contact</a>
+    <a href="/architecture/" class="menu-btn">Architecture</a>
+    <a href="/design/" class="menu-btn">Design</a>
+    <a href="/about/" class="menu-btn">About</a>
+    <a href="/contact/" class="menu-btn">Contact</a>
   </nav>
 </aside>
 
-<main class="main">
-  <section class="view notfound active">
+<!-- ================= MAIN ================= -->
+<main class="main" id="main">
+  <section class="view active notfound">
     <header class="section-header"><h1>PAGE NOT FOUND</h1></header>
     <div class="notfound-inner">
       <p>We couldn’t find what you were looking for.</p>
       <a href="/">Back to the homepage</a>
     </div>
   </section>
+  <button class="to-top" type="button" aria-label="Back to top"></button>
 </main>
 
+<!-- ================= FULLSCREEN ================= -->
+<div class="fullscreen" id="fullscreen" role="dialog" aria-label="Image viewer" aria-hidden="true">
+  <img alt="">
+</div>
+
+<script src="/script.js"></script>
 </body>
 </html>
